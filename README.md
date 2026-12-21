@@ -75,12 +75,4 @@ After recovering from burnout, I made a clean cut and started the **GenAI Engine
   <img src="https://img.shields.io/badge/Autodesk_Fusion-FF6A00?style=flat-square&logo=autodesk&logoColor=white" alt="Autodesk Fusion" />
 </p>
 
----
-
-### Projects
-
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **`bambu-filament-cost-calc`** | Python CLI tool calculating real 3D print unit costs (filament weight, energy, labor, buffer, and margin) for Bambu Lab prints. | In Development |
-| **`fl-sample-renamer`** | Python file organizer that parses BPM and musical keys from sample packs. | Planned |
 
